@@ -2,6 +2,8 @@
 
 This project analyzes the Telco customer churn dataset to build a predictive model for identifying customers who are likely to churn.
 
+> **Note:** This project was completed as part of a course requirement. I do not plan to continue or maintain this project. It requires more practical data to keep the idea and the project alive.
+
 ## Description
 
 The project involves the following steps:
